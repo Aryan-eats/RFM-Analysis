@@ -1,5 +1,5 @@
 
-# RFM Analysis Project (By Risha)
+# RFM Analysis Project
 
 ## Overview
 This project is my personal exploration and implementation of RFM (Recency, Frequency, Monetary) Analysis using SQL. I chose this project to deepen my understanding of customer segmentation and data-driven marketing strategies. All queries and logic are written and tested by me, and the approach reflects my own learning journey.
